@@ -1,0 +1,116 @@
+/* Better global reset */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #2d3748;
+}
+
+/* Style the updated logo class */
+.logo {
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 3px; /* Slightly wider tracking for luxury feel */
+    text-transform: uppercase;
+}
+
+.logo span {
+    color: #fda085; 
+    font-weight: 300; /* Crisper contrast against the bold font */
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 5%;
+    background: rgba(15, 15, 20, 0.75); /* Darker overlay for better text contrast */
+    backdrop-filter: blur(12px);    
+    -webkit-backdrop-filter: blur(12px); /* Safari support */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.index-hero {
+    display: grid;
+    place-items: center; /* Cleaner layout engine for perfect viewport centering */
+    min-height: 100vh; /* Prevents mobile clipping compared to 100vh */
+    width: 100%;
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+    padding: 40px 20px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap: 20px;
+    text-align: center;
+}
+
+/* Typography Polish */
+.hero-content h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem); /* Responsive font sizing */
+    color: #ffffff;
+    margin: 0;
+    font-weight: 800;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Separates text from bright background */
+}
+
+.hero-content h3 {
+    font-size: clamp(1.1rem, 2vw, 1.5rem);
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 600px;
+    line-height: 1.6;
+    margin: 0 auto;
+    font-weight: 400;
+}
+
+/* Premium Button Overhaul */
+.hero-btn {
+    color: #ffffff;
+    background: #2d3436; /* Dark slate button creates an excellent anchor point */
+    border: none;
+    border-radius: 50px;
+    padding: 16px 36px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s ease; 
+}
+
+.hero-btn:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    transform: translateY(-4px);
+    background: #1e2223; /* Subtle darkening on hover */
+}
+
+.hero-btn:active {
+    transform: translateY(-1px); /* Mimics a real physical press depth */
+}
+
+/* Smooth fade-in for dynamic text updates */
+.fade-in {
+    animation: fadeInEffect 0.6s ease forwards;
+}
+
+@keyframes fadeInEffect {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
